@@ -46,5 +46,3 @@ Once you push your final changes, if you go to the Rapture repository in GitHub 
 " 'your-branch' had recent pushes 0 seconds ago - Create a Pull Request "
 
 By clicking the 'Create a Pull Request' button, you can write the PR based on the template provided for you. Remember to read through the instructions thoroughly and check all the required items are provided / completed in your PR.
-
-Along with this, if you have any concerns or queries you should also mention them in your PR so that Shazeel or Emily can have a look into it.
