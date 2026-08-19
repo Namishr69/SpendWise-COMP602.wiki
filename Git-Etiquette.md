@@ -41,7 +41,7 @@ Commits can be done by typing commands in the terminal or through Visual Studio 
 When you have finished your task/feature completely and pushed everything, you then have to open up a pull request for review (this includes after testing your features!)
 
 ### Pull Requests (PR)
-Once you push your final changes, if you go to the Rapture repository in GitHub you'll see a new popup message at the top saying something along the lines of:
+Once you push your final changes, if you go to the SpendWise repository in GitHub you'll see a new popup message at the top saying something along the lines of:
 
 " 'your-branch' had recent pushes 0 seconds ago - Create a Pull Request "
 
